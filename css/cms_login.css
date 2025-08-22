@@ -1,0 +1,73 @@
+body {
+    background: linear-gradient(135deg, #6e8efb, #a777e3);
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.login-card {
+    background: #fff;
+    padding: 2.5rem 2rem;
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(44, 62, 80, 0.15);
+    width: 100%;
+    max-width: 370px;
+}
+.login-card h2 {
+    margin-bottom: 1.5rem;
+    font-weight: 600;
+    color: #6e8efb;
+    text-align: center;
+}
+.form-group {
+    margin-bottom: 1.2rem;
+}
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #444;
+    font-size: 1rem;
+}
+.form-group input {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 1rem;
+    background: #f7f7f7;
+    transition: border-color 0.2s;
+    box-sizing: border-box; /* Add this line */
+}
+.form-group input:focus {
+    border-color: #6e8efb;
+    outline: none;
+}
+.login-btn {
+    width: 100%;
+    padding: 0.85rem;
+    background: linear-gradient(90deg, #6e8efb 0%, #a777e3 100%);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(44, 62, 80, 0.08);
+    transition: background 0.2s;
+}
+.login-btn:hover {
+    background: linear-gradient(90deg, #a777e3 0%, #6e8efb 100%);
+}
+.error {
+    color: #e74c3c;
+    text-align: center;
+    margin-bottom: 1rem;
+    font-size: 0.98rem;
+}
+@media (max-width: 480px) {
+    .login-card {
+        padding: 2rem 1rem;
+    }
+}

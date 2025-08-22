@@ -1,0 +1,190 @@
+body {
+    background: #f4f6fb;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+}
+.login-card {
+    background: #fff;
+    padding: 2.5rem 2rem;
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(44, 62, 80, 0.15);
+    width: 100%;
+    max-width: 370px;
+}
+.login-card h2 {
+    margin-bottom: 1.5rem;
+    font-weight: 600;
+    color: #6e8efb;
+    text-align: center;
+}
+.form-group {
+    margin-bottom: 1.2rem;
+}
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #444;
+    font-size: 1rem;
+}
+.form-group input {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 1rem;
+    background: #f7f7f7;
+    transition: border-color 0.2s;
+    box-sizing: border-box; /* Add this line */
+}
+.form-group input:focus {
+    border-color: #6e8efb;
+    outline: none;
+}
+.login-btn {
+    width: 100%;
+    padding: 0.85rem;
+    background: linear-gradient(90deg, #6e8efb 0%, #a777e3 100%);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(44, 62, 80, 0.08);
+    transition: background 0.2s;
+}
+.login-btn:hover {
+    background: linear-gradient(90deg, #a777e3 0%, #6e8efb 100%);
+}
+.error {
+    color: #e74c3c;
+    text-align: center;
+    margin-bottom: 1rem;
+    font-size: 0.98rem;
+}
+.dashboard-header {
+    background: linear-gradient(90deg, #6e8efb 0%, #a777e3 100%);
+    color: #fff;
+    padding: 24px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 8px rgba(44,62,80,0.08);
+}
+.dashboard-header h1 {
+    margin: 0;
+    font-size: 2rem;
+    font-weight: 600;
+}
+.logout-btn {
+    background: #dc3545;
+    color: #fff;
+    padding: 10px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 500;
+    border: none;
+    transition: background 0.2s;
+}
+.logout-btn:hover {
+    background: #b71c1c;
+}
+.dashboard-container {
+    max-width: 950px;
+    margin: 40px auto;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 2px 16px rgba(44,62,80,0.08);
+    padding: 32px;
+}
+.dashboard-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 24px;
+}
+.dashboard-top h2 {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: #6e8efb;
+}
+.add-btn {
+    background: #6e8efb;
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 500;
+    border: none;
+    transition: background 0.2s;
+}
+.add-btn:hover {
+    background: #a777e3;
+}
+.dashboard-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+}
+.dashboard-table th, .dashboard-table td {
+    padding: 14px 12px;
+    text-align: left;
+    border-bottom: 1px solid #f0f0f0;
+}
+.dashboard-table th {
+    background: #f7f7f7;
+    font-weight: 600;
+    color: #444;
+}
+.dashboard-table tr:last-child td {
+    border-bottom: none;
+}
+.btn {
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 500;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    margin-right: 6px;
+    transition: background 0.2s;
+}
+.edit-btn {
+    background: #6e8efb;
+    color: #fff;
+}
+.edit-btn:hover {
+    background: #a777e3;
+}
+.delete-btn {
+    background: #dc3545;
+    color: #fff;
+}
+.delete-btn:hover {
+    background: #b71c1c;
+}
+@media (max-width: 600px) {
+    .dashboard-container {
+        padding: 16px;
+    }
+    .dashboard-header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 16px;
+    }
+    .dashboard-top {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+    .dashboard-table th, .dashboard-table td {
+        padding: 10px 6px;
+    }
+}
+@media (max-width: 480px) {
+    .login-card {
+        padding: 2rem 1rem;
+    }
+}
